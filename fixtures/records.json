@@ -1,0 +1,97 @@
+{
+  "gateway": {
+    "G1": {
+      "slots": 2,
+      "retain": 12,
+      "points": [
+        "T",
+        "P"
+      ]
+    },
+    "G2": {
+      "slots": 1,
+      "retain": 8,
+      "points": [
+        "T"
+      ]
+    }
+  },
+  "subs": [
+    {
+      "id": "a",
+      "point": "T",
+      "period": 2,
+      "offset": 0,
+      "horizon": 8,
+      "raw": true
+    },
+    {
+      "id": "b",
+      "point": "T",
+      "period": 2,
+      "offset": 1,
+      "horizon": 6,
+      "raw": true
+    },
+    {
+      "id": "c",
+      "point": "P",
+      "period": 4,
+      "offset": 0,
+      "horizon": 10,
+      "raw": false
+    }
+  ],
+  "events": [
+    {
+      "device": "G1",
+      "kind": "active",
+      "rev": 2,
+      "point": "T",
+      "period": 2,
+      "offset": 0
+    },
+    {
+      "device": "G1",
+      "kind": "configure-ack",
+      "rev": 3,
+      "point": "T",
+      "period": 1,
+      "offset": 0
+    },
+    {
+      "device": "G1",
+      "kind": "aggregate",
+      "rev": 2,
+      "point": "T",
+      "span": [
+        0,
+        8
+      ]
+    },
+    {
+      "device": "G2",
+      "kind": "frame",
+      "rev": 1,
+      "point": "T",
+      "at": 3
+    },
+    {
+      "device": "G1",
+      "kind": "deleted",
+      "rev": 2,
+      "point": "T",
+      "span": [
+        0,
+        4
+      ]
+    },
+    {
+      "device": "G1",
+      "kind": "frame",
+      "rev": 2,
+      "point": "T",
+      "at": 4
+    }
+  ]
+}
