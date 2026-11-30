@@ -93,5 +93,31 @@
       "point": "T",
       "at": 4
     }
+  ],
+  "available": [
+    {
+      "device": "G2",
+      "point": "T",
+      "period": 2,
+      "offset": 1,
+      "span": [
+        1,
+        7
+      ]
+    }
+  ],
+  "consumers": [
+    {
+      "sub": "a",
+      "acceptedThrough": 4,
+      "issued": [
+        "rev2:4"
+      ]
+    },
+    {
+      "sub": "b",
+      "acceptedThrough": null,
+      "issued": []
+    }
   ]
 }
