@@ -1,0 +1,7 @@
+{
+  "label": "值班员新增高精度订阅 e（T p2o1，原片保留 9）",
+  "addSubs": [
+    { "id": "e", "point": "T", "period": 2, "offset": 1, "horizon": 9, "raw": true }
+  ],
+  "now": 12
+}

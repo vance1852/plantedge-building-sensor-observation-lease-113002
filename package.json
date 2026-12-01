@@ -1,0 +1,19 @@
+{
+  "name": "factory-telemetry-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "老厂房设备测点订阅分配、采集共用决策与掉线数据接续（Node.js 标准库，零依赖）",
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.2"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node desk.mjs demo",
+    "plan": "node desk.mjs plan",
+    "plan:json": "node desk.mjs plan --json",
+    "replay": "node desk.mjs replay",
+    "drill": "node drill.mjs"
+  },
+  "license": "UNLICENSED"
+}

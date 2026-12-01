@@ -1,0 +1,9 @@
+{
+  "label": "采纳能力升级：G1/T 改为 p1o0，并收到 active rev4 实配确认",
+  "capabilities": [
+    { "device": "G1", "point": "T", "period": 1, "offset": 0, "status": "proposed" }
+  ],
+  "ingest": [
+    { "device": "G1", "kind": "active", "rev": 4, "point": "T", "period": 1, "offset": 0 }
+  ]
+}
